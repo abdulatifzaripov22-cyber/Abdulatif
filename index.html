@@ -72,7 +72,7 @@ nav .btn{min-height:44px;padding:0 20px}
 <p class="lead">Final exams are coming. The IBM Full Course explains the whole module in short video lessons and a full study book, in the same order as your lectures.</p>
 <div class="ctas"><a class="btn gold" href="https://t.me/aspire_unity_admin">Register for 49,000 so’m</a><a class="btn ghost" href="#demo">Watch a demo lesson</a></div>
 <p class="note">Launch price for the first week. After that the course costs 79,000 so’m.</p>
-<div class="partners"><span>Together with</span><img src="a/au.webp" alt="Aspire Unity"><b>×</b><img src="a/sc.webp" alt="MDIST Students’ Council"></div>
+<div class="partners"><span>Together with</span><img src="a/au.webp" alt="Aspire Unity"></div>
 </div>
 <div class="pic">
 <div class="tag t1"><b>61</b>video lessons</div>
@@ -242,7 +242,7 @@ footer p{margin:0;font-size:14px}
 </style>
 <footer class="band"><div class="wrap">
 <div><p style="color:#fff;font:600 17px Poppins,sans-serif">IBM Full Course</p><p>Created by Abdulatif Zaripov · Tashkent, 2026</p><p>Contact: <a href="https://t.me/aspire_unity_admin">@aspire_unity_admin</a> on Telegram</p></div>
-<div class="partners"><img src="a/au.webp" alt="Aspire Unity"><b style="color:var(--gold);font-size:20px">×</b><img src="a/sc.webp" alt="MDIST Students’ Council"></div>
+<div class="partners"><img src="a/au.webp" alt="Aspire Unity"></div>
 </div></footer>
 
 <script>
@@ -252,7 +252,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 document.getElementById('chaps').innerHTML=chaps.map(([n,k],i)=>`<div class="chap"><div>${i+1}</div><div><h3>${esc(n)}</h3><p>${k} video lessons</p></div></div>`).join('');
 const ex=[["uzum","Uzum Market","A local example in a quick quiz: business or non-profit?"],["payme","Payme","How a want plus buying power becomes demand"],["sneaker","A Tashkent sneaker brand","What happens when customers abroad want your product"],["brand","A famous brand’s name","A quiz on franchising and using another company’s brand"]];
 document.getElementById('ex').innerHTML=ex.map(([f,t,d])=>`<figure><img src="a/ex_${f}.webp" alt="Lesson screenshot: ${esc(t)}"><figcaption>${esc(t)}<span>${esc(d)}</span></figcaption></figure>`).join('');
-const qs=[["Is this an official MDIST course?","No. It is an independent study companion made by a student, together with Aspire Unity and the MDIST Students’ Council. It follows the IBM lecture order, but always check your lecturer’s slides and module guide for what will be assessed."],["How do I get access?","Message @aspire_unity_admin on Telegram, pay once, and you get a personal invite link to the private channel."],["Can I share my access with friends?","Access is personal, one person per payment. Shared accounts may be removed. Ask the admin about joining together with friends."],["What do I need to watch it?","Only Telegram, on your phone or laptop. Every lesson comes in a vertical and a wide version."],["Does it replace the lectures?","No. It helps you understand and revise what is taught in the lectures, so you come to the exam prepared."]];
+const qs=[["Is this an official MDIST course?","No. It is an independent study companion made by a student, together with Aspire Unity. It follows the IBM lecture order, but always check your lecturer’s slides and module guide for what will be assessed."],["How do I get access?","Message @aspire_unity_admin on Telegram, pay once, and you get a personal invite link to the private channel."],["Can I share my access with friends?","Access is personal, one person per payment. Shared accounts may be removed. Ask the admin about joining together with friends."],["What do I need to watch it?","Only Telegram, on your phone or laptop. Every lesson comes in a vertical and a wide version."],["Does it replace the lectures?","No. It helps you understand and revise what is taught in the lectures, so you come to the exam prepared."]];
 document.getElementById('qs').innerHTML=qs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
 }
 </script>
